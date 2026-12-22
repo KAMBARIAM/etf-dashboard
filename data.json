@@ -2,83 +2,83 @@
   {
     "symbol": "NIFTYBEES.NS",
     "name": "NIP IND ETF NIFTY BEES",
-    "current_price": NaN,
+    "current_price": 290.45,
     "low_52w": 251.7,
     "high_52w": 298.99,
-    "change_from_low_pct": NaN,
-    "change_from_high_pct": NaN
+    "change_from_low_pct": 15.4,
+    "change_from_high_pct": -2.86
   },
   {
     "symbol": "JUNIORBEES.NS",
     "name": "NIP IND ETF JUNIOR BEES",
-    "current_price": NaN,
+    "current_price": 777.08,
     "low_52w": 632.34,
     "high_52w": 823.97,
-    "change_from_low_pct": NaN,
-    "change_from_high_pct": NaN
+    "change_from_low_pct": 22.89,
+    "change_from_high_pct": -5.69
   },
   {
     "symbol": "BANKBEES.NS",
     "name": "NIP IND ETF BANK BEES",
-    "current_price": NaN,
+    "current_price": 650.04,
     "low_52w": 515.98,
     "high_52w": 676.64,
-    "change_from_low_pct": NaN,
-    "change_from_high_pct": NaN
+    "change_from_low_pct": 25.98,
+    "change_from_high_pct": -3.93
   },
   {
     "symbol": "ITBEES.NS",
     "name": "NIP IND ETF IT",
-    "current_price": NaN,
+    "current_price": 36.29,
     "low_52w": 28.55,
     "high_52w": 44.27,
-    "change_from_low_pct": NaN,
-    "change_from_high_pct": NaN
+    "change_from_low_pct": 27.11,
+    "change_from_high_pct": -18.03
   },
   {
     "symbol": "CPSEETF.NS",
     "name": "CPSE ETF",
-    "current_price": NaN,
+    "current_price": 91.48,
     "low_52w": 84.1,
     "high_52w": 112.0,
-    "change_from_low_pct": NaN,
-    "change_from_high_pct": NaN
+    "change_from_low_pct": 8.78,
+    "change_from_high_pct": -18.32
   },
   {
     "symbol": "MON100.NS",
     "name": "MOTILAL OS NASDAQ100 ETF",
-    "current_price": NaN,
+    "current_price": 287.79,
     "low_52w": 213.01,
     "high_52w": 354.9,
-    "change_from_low_pct": NaN,
-    "change_from_high_pct": NaN
+    "change_from_low_pct": 35.11,
+    "change_from_high_pct": -18.91
   },
   {
     "symbol": "GOLDBEES.NS",
     "name": "NIP IND ETF GOLD BEES",
-    "current_price": NaN,
+    "current_price": 101.27,
     "low_52w": 99.88,
     "high_52w": 148.14,
-    "change_from_low_pct": NaN,
-    "change_from_high_pct": NaN
+    "change_from_low_pct": 1.39,
+    "change_from_high_pct": -31.64
   },
   {
     "symbol": "SILVERBEES.NS",
     "name": "NIPPONAMC - NETFSILVER",
-    "current_price": NaN,
-    "low_52w": 137.6,
+    "current_price": 137.11,
+    "low_52w": 136.62,
     "high_52w": 360.0,
-    "change_from_low_pct": NaN,
-    "change_from_high_pct": NaN
+    "change_from_low_pct": 0.36,
+    "change_from_high_pct": -61.91
   },
   {
     "symbol": "HDFCNIFTY.NS",
     "name": "HDFCAMC - HDFCNIFTY",
-    "current_price": 288.43,
+    "current_price": 287.37,
     "low_52w": 244.82,
     "high_52w": 306.15,
-    "change_from_low_pct": 17.81,
-    "change_from_high_pct": -5.79
+    "change_from_low_pct": 17.38,
+    "change_from_high_pct": -6.13
   },
   {
     "symbol": "MOM100.NS",
