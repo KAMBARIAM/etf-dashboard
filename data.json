@@ -74,28 +74,19 @@
   {
     "symbol": "HDFCNIFTY.NS",
     "name": "HDFCAMC - HDFCNIFTY",
-    "current_price": 285.01,
+    "current_price": 285.81,
     "low_52w": 244.82,
     "high_52w": 306.15,
-    "change_from_low_pct": 16.42,
-    "change_from_high_pct": -6.91
+    "change_from_low_pct": 16.74,
+    "change_from_high_pct": -6.64
   },
   {
     "symbol": "MOM100.NS",
     "name": "MOTILAL OS MIDCAP100 ETF",
-    "current_price": 67.56,
-    "low_52w": 56.15,
+    "current_price": 65.45,
+    "low_52w": 59.31,
     "high_52w": 70.32,
-    "change_from_low_pct": 20.32,
-    "change_from_high_pct": -3.92
-  },
-  {
-    "symbol": "SETFNIF50.NS",
-    "name": "SBI NIFTY 50 ETF",
-    "current_price": 270.44,
-    "low_52w": 234.87,
-    "high_52w": 284.81,
-    "change_from_low_pct": 15.14,
-    "change_from_high_pct": -5.05
+    "change_from_low_pct": 10.35,
+    "change_from_high_pct": -6.93
   }
 ]
